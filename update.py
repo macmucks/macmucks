@@ -41,7 +41,7 @@ def text(x, y, size, fill, weight, s, anchor="start", extra=""):
 
 
 def box(x, y, w, h):
-    return '<rect x="%s" y="%s" width="%s" height="%s" rx="12" fill="#0d1117" stroke="#30363d"/>' % (x, y, w, h)
+    return '<rect x="%s" y="%s" width="%s" height="%s" rx="14" fill="#11161d" stroke="#2b333d"/>' % (x, y, w, h)
 
 
 out = []
@@ -64,7 +64,7 @@ for i, (n, label) in enumerate(tiles):
 out.append(text(0, 262, 22, "#ffffff", 700, "Contributions"))
 out.append(text(W, 262, 15, "#ffffff", 400, "%s in the last year" % total, "end"))
 out.append(box(0.5, 280.5, W - 1, 190))
-S, OX, OY = 15, 44, 332
+S, OX, OY = 15, 66, 332
 COL = ["#161b22", "#196c2e", "#26a641", "#39d353", "#56e56b"]
 last = None
 for i, (d, lvl) in enumerate(cells):
@@ -93,8 +93,8 @@ for name, color in LANGS:
 
 H = 604
 svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="-1 -1 %d %d" font-family="%s">'
-       '<rect x="-1" y="-1" width="%d" height="%d" fill="#010409"/>%s</svg>') % (
-    W + 2, H + 2, W + 2, H + 2, FONT, W + 2, H + 2, "".join(out))
+       '%s</svg>') % (
+    W + 2, H + 2, W + 2, H + 2, FONT, "".join(out))
 with open("hub.svg", "w", encoding="utf-8") as f:
     f.write(svg)
 print("ok", total, len(cells), user.get("public_repos"), stars, days_active)
