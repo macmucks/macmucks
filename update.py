@@ -1,4 +1,4 @@
-import json, os, re, datetime, urllib.request
+﻿import json, os, re, datetime, urllib.request
 from html import escape
 
 U = "macmucks"
@@ -91,6 +91,6 @@ H = 482
 svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="-1 -1 %d %d" font-family="%s">'
        '%s</svg>') % (
     W + 2, H + 2, W + 2, H + 2, FONT, "".join(out))
-with open("hub.svg", "w", encoding="utf-8") as f:
+with open("profile-hub.svg", "w", encoding="utf-8") as f:
     f.write(svg)
 print("ok", total, len(cells), user.get("public_repos"), stars, days_active)

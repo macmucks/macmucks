@@ -1,3 +1,1 @@
-<p align="center">
-<img src="hub.svg?v=3" width="100%" alt="macmucks Hub" />
-</p>
+﻿<p align="center"><a href="#"><img src="profile-hub.svg" width="100%" alt="macmucks Hub" /></a></p>
