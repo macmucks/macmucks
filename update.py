@@ -53,12 +53,7 @@ out.append(text(28, 70, 15, "#9da5b0", 400, "Explore my open source contribution
 # stat tiles
 tiles = [(user.get("public_repos", 0), "TOTAL REPOS"), (stars, "ALL STARS"),
          (user.get("followers", 0), "FOLLOWERS"), (days_active, "DAYS ACTIVE")]
-tw = (W - 3 * 16) / 4
-for i, (n, label) in enumerate(tiles):
-    x = i * (tw + 16)
-    out.append(box(x + 0.5, 112.5, tw - 1, 104))
-    out.append(text(x + tw / 2, 168, 38, "#ffffff", 700, n, "middle"))
-    out.append(text(x + tw / 2, 196, 12, "#9da5b0", 400, label, "middle", 'letter-spacing="1.5"'))
+out.append('<g transform="translate(0,-122)">')
 
 # contributions
 out.append(text(0, 262, 22, "#ffffff", 700, "Contributions"))
@@ -91,7 +86,8 @@ for name, color in LANGS:
     out.append(text(x + 32, 573, 14, "#e6edf3", 400, name))
     x += w + 12
 
-H = 604
+out.append("</g>")
+H = 482
 svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="-1 -1 %d %d" font-family="%s">'
        '%s</svg>') % (
     W + 2, H + 2, W + 2, H + 2, FONT, "".join(out))
